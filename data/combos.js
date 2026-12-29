@@ -76,7 +76,7 @@
         '6. Пицца Пепперони',
       ],
       price: 1490,
-      image: 'assets/images/menu/combos/combo-family.webp',
+      image: 'assets/images/menu/combos/combo-family-20261229-v2.webp',
       isPlaceholderImage: false,
       available: true,
       tags: ['Семейный сет'],

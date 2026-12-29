@@ -73,7 +73,7 @@
 
 ## Комбо-наборы, ожидающие перегенерации (после сброса квоты)
 
-1. **`assets/images/menu/combos/combo-family.webp` (`Семейное комбо` — 1490 сом)** *(предыдущий кандидат отклонён из-за сплит-коллажа)*:
+1. **`assets/images/menu/combos/combo-family-20261229-v2.webp` (`Семейное комбо` — 1490 сом)** *(предыдущий кандидат отклонён из-за сплит-коллажа)*:
    > *Single cohesive overhead 45-degree restaurant table photograph (strictly NO split panels, NO collage): a wide wooden dining table holding one long dark slate sushi platter with 5 distinct roll varieties (creamy gentle cold roll, baked orange California, cucumber mini maki, classic orange tobiko California, crispy chicken tempura roll) beside ONE hot round Pepperoni pizza and soy bowls in warm natural daylight, no hotdog, no fries, no text, no logos.*
 2. **`assets/images/menu/combos/combo-beyishim-apam-20261229-v2.webp` (`Бейишим апам` — 2400 сом)**:
    > *Lavish cohesive restaurant feast overhead-45 photograph (NO collage): two full round pizzas side-by-side — one creamy roasted chicken Caesar pizza with fresh romaine and parmesan shavings, one classic Pepperoni pizza — beside a large rectangular platter displaying TWO separate portions of baked chicken sushi rolls, baked California, fried rolls, cucumber kappa maki, and chicken rolls with chopsticks and soy dishes, warm daylight, no text, no logos.*
